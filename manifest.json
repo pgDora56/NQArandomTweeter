@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "NQA Random Tweeter",
+  "version": "1.0.0",
+  "description": "NQA2 slashed detection and random message sender",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://penpenpng.com/nqa2/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "NQA Random Tweeter"
+  }
+}
+

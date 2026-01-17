@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NQA Random Tweeter</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h1>NQA Random Tweeter</h1>
+        
+        <div class="section">
+            <div class="toggle-row">
+                <span class="toggle-label">Enable</span>
+                <label class="switch">
+                    <input type="checkbox" id="enableToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="section">
+            <label for="cooldown">Cooldown (ms)</label>
+            <input type="number" id="cooldown" min="0" max="30000" step="500" value="5000">
+        </div>
+
+        <div class="section">
+            <label>Messages</label>
+            <div id="messageList" class="message-list"></div>
+            <div class="add-message-row">
+                <input type="text" id="newMessage" placeholder="New message...">
+                <button id="addMessage" class="btn btn-add">+</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <button id="saveBtn" class="btn btn-save">Save</button>
+        </div>
+
+        <div id="status" class="status"></div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
+
