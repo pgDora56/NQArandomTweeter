@@ -113,56 +113,28 @@ input[type="text"]:focus {
     border-color: #00d4ff;
 }
 
-/* Message List */
-.message-list {
-    max-height: 200px;
-    overflow-y: auto;
-    margin-bottom: 8px;
-}
-
-.message-item {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 8px 10px;
-    background: #252540;
+/* Textarea */
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #333;
     border-radius: 6px;
-    margin-bottom: 6px;
+    background: #252540;
+    color: #eee;
     font-size: 13px;
+    font-family: inherit;
+    line-height: 1.5;
+    resize: vertical;
+    transition: border-color 0.2s;
 }
 
-.message-item:hover {
-    background: #303050;
+textarea:focus {
+    outline: none;
+    border-color: #00d4ff;
 }
 
-.message-text {
-    flex: 1;
-    word-break: break-all;
-}
-
-.btn-delete {
-    background: transparent;
-    border: none;
-    color: #ff6b6b;
-    cursor: pointer;
-    padding: 4px 8px;
-    font-size: 14px;
-    border-radius: 4px;
-    transition: background 0.2s;
-}
-
-.btn-delete:hover {
-    background: rgba(255, 107, 107, 0.2);
-}
-
-/* Add Message Row */
-.add-message-row {
-    display: flex;
-    gap: 8px;
-}
-
-.add-message-row input {
-    flex: 1;
+textarea::placeholder {
+    color: #666;
 }
 
 .btn {
@@ -172,17 +144,6 @@ input[type="text"]:focus {
     font-size: 14px;
     padding: 10px 16px;
     transition: all 0.2s;
-}
-
-.btn-add {
-    background: #00d4ff;
-    color: #1a1a2e;
-    font-weight: bold;
-    min-width: 42px;
-}
-
-.btn-add:hover {
-    background: #00b8e0;
 }
 
 .btn-save {
@@ -216,30 +177,22 @@ input[type="text"]:focus {
     color: #ff6b6b;
 }
 
-/* Scrollbar */
-.message-list::-webkit-scrollbar {
+/* Scrollbar for textarea */
+textarea::-webkit-scrollbar {
     width: 6px;
 }
 
-.message-list::-webkit-scrollbar-track {
+textarea::-webkit-scrollbar-track {
     background: #1a1a2e;
     border-radius: 3px;
 }
 
-.message-list::-webkit-scrollbar-thumb {
+textarea::-webkit-scrollbar-thumb {
     background: #444;
     border-radius: 3px;
 }
 
-.message-list::-webkit-scrollbar-thumb:hover {
+textarea::-webkit-scrollbar-thumb:hover {
     background: #555;
-}
-
-/* Empty State */
-.empty-state {
-    text-align: center;
-    padding: 20px;
-    color: #666;
-    font-size: 13px;
 }
 
